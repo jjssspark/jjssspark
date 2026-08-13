@@ -75,6 +75,7 @@ AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검
 <img src="https://img.shields.io/badge/XGBoost-0D1117?style=flat-square&logoColor=F0F0F0" alt="XGBoost">
 <img src="https://img.shields.io/badge/LightGBM-0D1117?style=flat-square&logoColor=F0F0F0" alt="LightGBM">
 <img src="https://img.shields.io/badge/YOLOv8-0D1117?style=flat-square&logoColor=F0F0F0" alt="YOLOv8">
+<img src="https://img.shields.io/badge/MediaPipe-0D1117?style=flat-square&logo=mediapipe&logoColor=0097A7" alt="MediaPipe">
 </td>
 </tr>
 <tr>
