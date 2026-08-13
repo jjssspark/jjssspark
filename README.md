@@ -103,7 +103,7 @@ AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검
 
 `React` `TypeScript` `Spring Boot` `FastAPI` `PostgreSQL`
 
-[Repository →](https://github.com/rhantj/work-flow)
+[Repository →](https://github.com/rhantj/work-flow) · [Demo →](https://t3-workflow-ai.site)
 
 </td>
 <td width="50%" valign="top">
@@ -114,7 +114,7 @@ AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검
 
 `Next.js` `FastAPI` `PostgreSQL` `Gemini API`
 
-[Repository →](https://github.com/jjssspark/OnQue)
+[Repository →](https://github.com/jjssspark/OnQue) · [Demo →](https://onque-frontend.vercel.app)
 
 </td>
 </tr>
@@ -145,13 +145,13 @@ KBO FA 선수의 최근 성적으로 예상 연봉을 예측하고 구단별 적
 <tr>
 <td width="50%" valign="top">
 
-### JIVIS
+### Zoner
 
-이름과 말투를 기억하고 대화를 이어받는 Claude 기반 개인 AI 비서.
+웹캠 영상을 브라우저 안에서만 분석해 학습 집중도를 5초마다 판정하고, 세션이 끝나면 언제 무너졌는지를 근거와 함께 리포트로 돌려주는 웹 앱.
 
-`Python` `Streamlit` `Claude API`
+`React` `MediaPipe` `Supabase`
 
-[Repository →](https://github.com/jjssspark/JIVIS)
+[Repository →](https://github.com/jjssspark/Zoner) · [Demo →](https://zoner-one.vercel.app)
 
 </td>
 <td width="50%" valign="top">
