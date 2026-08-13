@@ -1,102 +1,126 @@
 <div align="center">
 
-# 박지수 · JISU PARK
-
-Full-stack Developer
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1a2e,50:16213e,100:0f3460&height=170&section=header&text=JISU%20PARK&fontSize=52&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=Full-stack%20Developer&descSize=18&descAlign=50&descAlignY=65" alt="JISU PARK — Full-stack Developer" width="100%">
 
 쓰는 사람 입장에서 편한 서비스를 만들고, 필요한 곳에 AI를 붙입니다
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jjssspark.github.io-111827?style=for-the-badge&logo=github&logoColor=white)](https://jjssspark.github.io)
-[![Blog](https://img.shields.io/badge/Blog-Tistory-EC6C00?style=for-the-badge&logo=tistory&logoColor=white)](https://qkrwltn.tistory.com)
-[![Email](https://img.shields.io/badge/Email-hsyoun585@gmail.com-1A73E8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hsyoun585@gmail.com)
+<a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
+<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-EC6C00?style=for-the-badge&logo=tistory&logoColor=white" alt="Blog"></a>
+<a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-1A73E8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
----
+<br>
 
-## 소개
+## About
 
 백엔드부터 프론트엔드, 배포까지 서비스 전 구간을 직접 만듭니다.
 AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검색이 필요한 자리에 붙이고,
 느려지거나 엉뚱한 응답이 와도 서비스가 멈추지 않게 설계합니다.
 
-- 프로젝트 11개 — API 설계, DB, 화면, CI/CD 배포까지 전 구간 직접 구현
-- 10인 팀 WorkFlow AI에서 441커밋 중 359커밋, 2위 기여자
-- 문제를 풀면 원인과 실패한 시도까지 남겨, 다음 프로젝트에서 다시 찾지 않게 관리
+| | |
+|---|---|
+| 프로젝트 11개 | API 설계, DB, 화면, CI/CD 배포까지 전 구간 직접 구현 |
+| WorkFlow AI | 10인 팀에서 441커밋 중 359커밋, 2위 기여자 |
+| 기록 | 문제를 풀면 원인과 실패한 시도까지 남겨, 다음에 다시 찾지 않게 관리 |
 
----
+<br>
 
-## 기술 스택
+## Tech
 
-Language
+| | |
+|---|---|
+| **Language** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white) |
+| **Data / Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white) |
+| **ML / DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-006ACC?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square) |
+| **LLM / RAG** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white) ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+<br>
 
-Backend
+## Projects
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Frontend
+### WorkFlow AI
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
+팀의 회의·업무·개발 기록·산출물·평가 근거를 AI로 하나의 흐름으로 잇는 협업 플랫폼. 10인 팀, 2위 기여자.
 
-Data / Infra
+`React` `Spring Boot` `FastAPI` `LangGraph` `Redis`
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+[Repository →](https://github.com/rhantj/work-flow)
 
-ML / Deep Learning
+</td>
+<td width="50%" valign="top">
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-006ACC?style=flat-square)
-![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+### OnQue
 
-LLM / RAG
+회의록을 LLM으로 요약하고, 대화에서 약속을 뽑아 추적하는 팀 협업 워크스페이스.
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+`Next.js` `FastAPI` `PostgreSQL` `Gemini API`
 
----
+[Repository →](https://github.com/jjssspark/OnQue)
 
-## 대표 프로젝트
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-| 프로젝트 | 한 줄 소개 | 스택 | 링크 |
-|---|---|---|---|
-| WorkFlow AI | 팀의 회의·업무·개발 기록·산출물·평가 근거를 AI로 하나의 흐름으로 잇는 협업 플랫폼. 10인 팀, 2위 기여자 | React · Spring Boot · FastAPI · LangGraph · Redis | [Repo](https://github.com/rhantj/work-flow) |
-| OnQue | 회의록을 LLM으로 요약하고, 대화에서 약속을 뽑아 추적하는 팀 협업 워크스페이스 | Next.js · FastAPI · PostgreSQL · Gemini API | [Repo](https://github.com/jjssspark/OnQue) |
-| DiamondScout AI | Statcast 데이터로 다음 구종을 예측하고, RAG로 코칭 리포트와 Q&A를 제공하는 야구 전력분석 도구 | Python · scikit-learn · FAISS · Gradio | [Repo](https://github.com/jjssspark/DiamondScout-AI) · [Demo](https://diamondscout-ai.onrender.com)<sup>*</sup> |
-| SalaryCast AI | KBO FA 선수의 최근 성적으로 예상 연봉을 예측하고 구단별 적정 제시가를 추천 | XGBoost · LightGBM · SHAP · Streamlit | [Repo](https://github.com/jjssspark/SalaryCast_AI) |
-| JIVIS | 이름과 말투를 기억하고 대화를 이어받는 Claude 기반 개인 AI 비서 | Python · Streamlit · Claude API | [Repo](https://github.com/jjssspark/JIVIS) |
+### DiamondScout AI
 
-<sup>*</sup> 무료 플랜이라 첫 접속 시 콜드 스타트로 30초쯤 걸립니다.
+Statcast 데이터로 다음 구종을 예측하고, RAG로 코칭 리포트와 Q&A를 제공하는 야구 전력분석 도구.
 
-전체 11개 프로젝트는 [포트폴리오 사이트](https://jjssspark.github.io)에 정리해 두었습니다.
+`Python` `scikit-learn` `FAISS` `Gradio`
 
----
+[Repository →](https://github.com/jjssspark/DiamondScout-AI) · [Demo →](https://diamondscout-ai.onrender.com)
 
-## 이런 문제를 풀었습니다
+</td>
+<td width="50%" valign="top">
+
+### SalaryCast AI
+
+KBO FA 선수의 최근 성적으로 예상 연봉을 예측하고 구단별 적정 제시가를 추천.
+
+`XGBoost` `LightGBM` `SHAP` `Streamlit`
+
+[Repository →](https://github.com/jjssspark/SalaryCast_AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### JIVIS
+
+이름과 말투를 기억하고 대화를 이어받는 Claude 기반 개인 AI 비서.
+
+`Python` `Streamlit` `Claude API`
+
+[Repository →](https://github.com/jjssspark/JIVIS)
+
+</td>
+<td width="50%" valign="top">
+
+### 전체 프로젝트
+
+11개 프로젝트의 스크린샷과 기술 근거를 포트폴리오 사이트에 정리해 두었습니다.
+
+[jjssspark.github.io →](https://jjssspark.github.io)
+
+</td>
+</tr>
+</table>
+
+> DiamondScout AI 데모는 무료 플랜이라 첫 접속 시 콜드 스타트로 30초쯤 걸립니다.
+
+<br>
+
+## Engineering
 
 <details>
 <summary><b>RAG·대시보드 비동기 처리 — Redis Queue 전환</b></summary>
@@ -140,14 +164,18 @@ HF Inference API는 서버리스라 파인튜닝한 커스텀 임베딩 모델�
 
 </details>
 
----
+<br>
 
 <div align="center">
 
-궁금한 점이나 함께 만들어 볼 것이 있다면 편하게 연락 주세요.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jjssspark&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" width="100%">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jjssspark.github.io-111827?style=flat-square&logo=github&logoColor=white)](https://jjssspark.github.io)
-[![Blog](https://img.shields.io/badge/Blog-Tistory-EC6C00?style=flat-square&logo=tistory&logoColor=white)](https://qkrwltn.tistory.com)
-[![Email](https://img.shields.io/badge/Email-hsyoun585@gmail.com-1A73E8?style=flat-square&logo=gmail&logoColor=white)](mailto:hsyoun585@gmail.com)
+<br><br>
+
+궁금한 점이나 함께 만들어 볼 것이 있다면 편하게 연락 주세요
+
+<a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0f3460?style=flat-square&logo=github&logoColor=white" alt="Portfolio"></a>
+<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-EC6C00?style=flat-square&logo=tistory&logoColor=white" alt="Blog"></a>
+<a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-1A73E8?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
