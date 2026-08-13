@@ -172,72 +172,80 @@ KBO FA 선수의 최근 성적으로 예상 연봉을 예측하고 구단별 적
 
 ## `04` Engineering
 
-직접 작성한 커밋에서 고른 문제들입니다.
+직접 작성한 커밋에서 고른 문제들입니다. 증상과 원인이 바로 이어지지 않았던 것 위주로 골랐습니다.
 
 <details>
-<summary><b>부가 기능 실패가 핵심 API를 500으로 만들던 트랜잭션 전파 문제</b></summary>
+<summary><b>부가 기능 실패가 핵심 API를 500으로 만들던 트랜잭션 전파 문제</b> · <code>7aab8dd7</code></summary>
 
 <br>
 
-활동 기록 저장이 실패하면 평가 확정·점수 저장 API 전체가 500으로 떨어졌습니다.
+**증상** — 활동 기록 저장이 실패하면 평가 확정·점수 저장 API 전체가 500으로 떨어졌습니다.
 
-호출자 메서드가 이미 `@Transactional`이라, 기록용 메서드의 `REQUIRED` 전파가 같은 물리 트랜잭션에 합류합니다. Spring Data JPA의 `save()`도 자체 트랜잭션 경계를 가져, 여기서 던진 예외가 경계를 빠져나가는 순간 참여 중인 트랜잭션 전체가 rollback-only로 마킹됩니다. 기록 메서드 안에서 예외를 잡아도 이미 늦어, 호출자의 최종 커밋이 `UnexpectedRollbackException`으로 실패합니다.
+**원인** — 호출자가 이미 `@Transactional`이라 기록 메서드가 같은 물리 트랜잭션에 합류했고, `save()`가 던진 예외가 트랜잭션 전체를 rollback-only로 마킹했습니다. `REQUIRES_NEW`로 바꿔도 부족했습니다 — 커밋이 메서드 반환 후 AOP 프록시에서 일어나 `try/catch`가 닿지 않기 때문입니다.
 
-`REQUIRES_NEW`로 바꾸는 것만으로도 부족했습니다. 같은 이유로 새 트랜잭션 자신이 rollback-only가 되고, 커밋은 메서드 바디가 반환된 뒤 AOP 프록시에서 일어나 `try/catch`가 닿지 않기 때문입니다.
+**조치** — `TransactionTemplate`으로 커밋을 `executeWithoutResult()` 안에서 동기적으로 일으켜 커밋 실패까지 같은 메서드에서 잡도록 했습니다. 회귀 테스트는 Mockito 대신 실제 DB의 NOT NULL 제약을 위반시켜 트랜잭션 오염을 재현합니다.
 
-`fix: 활동 기록 실패가 평가 확정/점수 저장 API를 500으로 만들던 문제 수정` · [`7aab8dd7`](https://github.com/rhantj/work-flow/commit/7aab8dd7)
+[커밋 보기 →](https://github.com/rhantj/work-flow/commit/7aab8dd7)
 
 </details>
 
 <details>
-<summary><b>내부 AI 엔드포인트 인증 누락 — 게이트웨이 우회 직접 호출 차단</b></summary>
+<summary><b>내부 AI 엔드포인트 인증 누락 — 게이트웨이 우회 호출 차단</b> · <code>003a4a0c</code></summary>
 
 <br>
 
-`X-Internal-Api-Key` 검증이 RAG/Assistant 엔드포인트에만 걸려 있었습니다. docker-compose로 노출된 FastAPI 8000 포트를 통해 Spring 게이트웨이를 우회한 직접 호출이 가능한 상태였습니다.
+**증상** — `X-Internal-Api-Key` 검증이 RAG/Assistant 엔드포인트에만 걸려 있었습니다.
 
-나머지 엔드포인트(delay·workload·checklist·contribution·meeting) 전체에 동일한 검증을 적용하고, `verify_internal_api_key`를 `core/security.py`로 옮겨 공용화했습니다. Spring 쪽 FastAPI 클라이언트 6개에도 헤더를 추가하고 회귀 테스트를 함께 갱신했습니다.
+**원인** — docker-compose로 노출된 FastAPI 8000 포트를 통해 Spring 게이트웨이를 우회한 직접 호출이 가능한 상태였습니다.
 
-`fix: 내부 AI 엔드포인트 전체에 서비스 간 공유 시크릿 인증 적용` · [`003a4a0c`](https://github.com/rhantj/work-flow/commit/003a4a0c)
+**조치** — 나머지 엔드포인트(delay·workload·checklist·contribution·meeting) 전체에 같은 검증을 적용하고 `verify_internal_api_key`를 `core/security.py`로 공용화했습니다. Spring 쪽 클라이언트 6개에도 헤더를 추가하고 회귀 테스트를 갱신했습니다.
+
+[커밋 보기 →](https://github.com/rhantj/work-flow/commit/003a4a0c)
 
 </details>
 
 <details>
-<summary><b>테스트에서만 안 잡히던 401 — Spring Security와 /error forward</b></summary>
+<summary><b>테스트에서만 안 잡히던 401 — Spring Security와 /error forward</b> · <code>84a9b03b</code></summary>
 
 <br>
 
-컨트롤러에서 처리되지 않은 예외에 500이 아닌 401이 반환됐습니다.
+**증상** — 처리되지 않은 예외에 500이 아니라 401이 반환됐습니다.
 
-Spring Boot의 `ErrorPageFilter`가 `/error`로 내부 forward를 하는데, `/error`가 `SecurityConfig`의 permitAll 목록에 없어 이 재요청이 인증 필요로 걸리고 있었습니다. MockMvc는 이 forward를 시뮬레이션하지 않아 그동안 테스트에서 드러나지 않았습니다. mock 없이 실제 서비스로 호출하면 정상(200/400), mock이 예외를 던지게 하면 401이 재현되는 것으로 원인을 확인하고 `/error`를 permitAll에 추가했습니다.
+**원인** — `ErrorPageFilter`가 `/error`로 내부 forward를 하는데 `/error`가 permitAll 목록에 없어 재요청이 인증에 걸렸습니다. MockMvc는 이 forward를 시뮬레이션하지 않아 그동안 드러나지 않았습니다.
 
-`fix: PR #452 백엔드 테스트 4건 실패 근본 원인 수정` · [`84a9b03b`](https://github.com/rhantj/work-flow/commit/84a9b03b)
+**조치** — mock 없이 호출하면 정상(200/400), mock이 예외를 던지면 401이 재현되는 것으로 원인을 확정하고 `/error`를 permitAll에 추가했습니다. 같은 PR에서 상태값 불일치(`"완료"` vs `"done"`)와 4xx까지 재시도하던 `@Retryable`도 함께 잡았습니다.
+
+[커밋 보기 →](https://github.com/rhantj/work-flow/commit/84a9b03b)
 
 </details>
 
 <details>
-<summary><b>프로젝트 전환 시 이전 요청이 화면을 덮어쓰던 경쟁 조건</b></summary>
+<summary><b>프로젝트 전환 시 이전 요청이 화면을 덮어쓰던 경쟁 조건</b> · <code>3caf32f7</code></summary>
 
 <br>
 
-프로젝트를 전환·생성한 직후, 이전 프로젝트로 나간 조회 요청이 뒤늦게 응답하면 그 응답이 이미 바뀐 현재 화면을 무조건 덮어써 다른 프로젝트의 회의록이 보였습니다.
+**증상** — 프로젝트를 전환한 직후 다른 프로젝트의 회의록이 화면에 보였습니다.
 
-응답 시점에 요청 당시의 `projectId`와 어긋나면 그 응답을 버리도록 `currentProjectIdRef` 가드를 적용했습니다. 알림 목록에서 쓰던 것과 같은 패턴으로 통일했습니다.
+**원인** — 이전 프로젝트로 나간 조회 요청이 뒤늦게 응답하면, 그 응답이 이미 바뀐 현재 화면을 무조건 덮어썼습니다.
 
-`fix: 회의록 목록 조회에서 프로젝트 전환 시 stale 응답을 무시한다` · [`3caf32f7`](https://github.com/rhantj/work-flow/commit/3caf32f7)
+**조치** — 응답 시점에 요청 당시의 `projectId`와 어긋나면 버리도록 `currentProjectIdRef` 가드를 적용하고, 알림 목록에서 쓰던 패턴과 통일했습니다.
+
+[커밋 보기 →](https://github.com/rhantj/work-flow/commit/3caf32f7)
 
 </details>
 
 <details>
-<summary><b>Flyway 버전 중복이 통합테스트 전체를 무너뜨린 건</b></summary>
+<summary><b>Flyway 버전 중복이 통합테스트 전체를 무너뜨린 건</b> · <code>b86da345</code></summary>
 
 <br>
 
-마이그레이션 두 개가 같은 버전(`20260728.2`)을 써서 `CompositeMigrationResolver`가 `FlywayException`을 던졌고, 이게 Testcontainers 기반 통합테스트 전체의 컨텍스트 로딩 실패로 번졌습니다. 증상은 테스트 실패였지만 원인은 SQL 파일 이름이었습니다.
+**증상** — Testcontainers 기반 통합테스트 전체가 컨텍스트 로딩부터 실패했습니다.
 
-backfill이 먼저, orphan 정리가 나중에 실행돼야 하는 순서를 확인하고 뒤쪽을 `_3`으로 재번호했습니다. SQL 내용은 건드리지 않았습니다.
+**원인** — 마이그레이션 두 개가 같은 버전(`20260728.2`)을 써서 `CompositeMigrationResolver`가 예외를 던졌습니다. 증상은 테스트 실패였지만 원인은 SQL 파일 이름이었습니다.
 
-`fix: Flyway 마이그레이션 버전 번호 중복 해소` · [`b86da345`](https://github.com/rhantj/work-flow/commit/b86da345)
+**조치** — backfill이 먼저, orphan 정리가 나중이어야 하는 실행 순서를 확인하고 뒤쪽만 `_3`으로 재번호했습니다. SQL 내용은 건드리지 않았습니다.
+
+[커밋 보기 →](https://github.com/rhantj/work-flow/commit/b86da345)
 
 </details>
 
