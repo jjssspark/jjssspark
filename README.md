@@ -1,47 +1,96 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1a2e,50:16213e,100:0f3460&height=170&section=header&text=JISU%20PARK&fontSize=52&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=Full-stack%20Developer&descSize=18&descAlign=50&descAlignY=65" alt="JISU PARK — Full-stack Developer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=JISU%20PARK&fontSize=54&fontColor=ffffff&fontAlign=50&fontAlignY=45&desc=Full-stack%20Developer&descSize=16&descAlign=50&descAlignY=68" alt="JISU PARK — Full-stack Developer" width="100%">
 
-쓰는 사람 입장에서 편한 서비스를 만들고, 필요한 곳에 AI를 붙입니다
+**쓰는 사람 입장에서 편한 서비스를 만들고, 필요한 곳에 AI를 붙입니다**
 
-<br>
-
-<a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
-<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-EC6C00?style=for-the-badge&logo=tistory&logoColor=white" alt="Blog"></a>
-<a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-1A73E8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Portfolio"></a>
+<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-0D1117?style=for-the-badge&logo=tistory&logoColor=EC6C00" alt="Blog"></a>
+<a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 
 </div>
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7B2FFF,100:00D9FF&height=3&section=header" width="100%" alt="">
 
-## About
+## `01` About
 
 백엔드부터 프론트엔드, 배포까지 서비스 전 구간을 직접 만듭니다.
 AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검색이 필요한 자리에 붙이고,
 느려지거나 엉뚱한 응답이 와도 서비스가 멈추지 않게 설계합니다.
 
-| | |
-|---|---|
-| 프로젝트 11개 | API 설계, DB, 화면, CI/CD 배포까지 전 구간 직접 구현 |
-| WorkFlow AI | 10인 팀에서 441커밋 중 359커밋, 2위 기여자 |
-| 기록 | 문제를 풀면 원인과 실패한 시도까지 남겨, 다음에 다시 찾지 않게 관리 |
+<table>
+<tr><td width="30%"><b>개인 프로젝트</b></td><td>API 설계부터 DB, 화면, 배포까지 혼자 완결한 서비스 다수</td></tr>
+<tr><td><b>팀 프로젝트</b></td><td>WorkFlow AI — 커밋 343건으로 7인 기여자 중 2위</td></tr>
+<tr><td><b>일하는 방식</b></td><td>문제를 풀면 원인과 실패한 시도까지 남겨, 다음에 다시 찾지 않게 관리</td></tr>
+</table>
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7B2FFF,100:00D9FF&height=3&section=header" width="100%" alt="">
 
-## Tech
+## `02` Tech
 
-| | |
-|---|---|
-| **Language** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white) |
-| **Data / Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white) |
-| **ML / DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-006ACC?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square) |
-| **LLM / RAG** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white) ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
+<table>
+<tr>
+<td><b>Language</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=F0F0F0" alt="Java">
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI">
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
+<img src="https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=F0F0F0" alt="Flask">
+<img src="https://img.shields.io/badge/Celery-0D1117?style=flat-square&logo=celery&logoColor=37814A" alt="Celery">
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=F0F0F0" alt="Next.js">
+<img src="https://img.shields.io/badge/Tailwind-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind">
+<img src="https://img.shields.io/badge/Streamlit-0D1117?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
+<img src="https://img.shields.io/badge/Gradio-0D1117?style=flat-square&logo=gradio&logoColor=F97316" alt="Gradio">
+</td>
+</tr>
+<tr>
+<td><b>Data / Infra</b></td>
+<td>
+<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis">
+<img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
+</td>
+</tr>
+<tr>
+<td><b>ML / DL</b></td>
+<td>
+<img src="https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch">
+<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow">
+<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn">
+<img src="https://img.shields.io/badge/XGBoost-0D1117?style=flat-square&logoColor=F0F0F0" alt="XGBoost">
+<img src="https://img.shields.io/badge/LightGBM-0D1117?style=flat-square&logoColor=F0F0F0" alt="LightGBM">
+<img src="https://img.shields.io/badge/YOLOv8-0D1117?style=flat-square&logoColor=F0F0F0" alt="YOLOv8">
+</td>
+</tr>
+<tr>
+<td><b>LLM / RAG</b></td>
+<td>
+<img src="https://img.shields.io/badge/Claude_API-0D1117?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude API">
+<img src="https://img.shields.io/badge/Gemini_API-0D1117?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini API">
+<img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face">
+<img src="https://img.shields.io/badge/FAISS-0D1117?style=flat-square&logo=meta&logoColor=0467DF" alt="FAISS">
+</td>
+</tr>
+</table>
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7B2FFF,100:00D9FF&height=3&section=header" width="100%" alt="">
 
-## Projects
+## `03` Projects
 
 <table>
 <tr>
@@ -49,9 +98,10 @@ AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검
 
 ### WorkFlow AI
 
-팀의 회의·업무·개발 기록·산출물·평가 근거를 AI로 하나의 흐름으로 잇는 협업 플랫폼. 10인 팀, 2위 기여자.
+팀의 회의·업무·개발 기록·산출물·평가 근거를 하나의 흐름으로 잇는 협업 플랫폼.
+회의록 AI 화면, 심사·기여도 분석, 개인 코멘트 시스템을 맡았습니다.
 
-`React` `Spring Boot` `FastAPI` `LangGraph` `Redis`
+`React` `TypeScript` `Spring Boot` `FastAPI` `PostgreSQL`
 
 [Repository →](https://github.com/rhantj/work-flow)
 
@@ -75,7 +125,7 @@ AI는 그 안에서 문제를 푸는 도구로 씁니다 — 요약, 예측, 검
 
 Statcast 데이터로 다음 구종을 예측하고, RAG로 코칭 리포트와 Q&A를 제공하는 야구 전력분석 도구.
 
-`Python` `scikit-learn` `FAISS` `Gradio`
+`scikit-learn` `FAISS` `Gradio`
 
 [Repository →](https://github.com/jjssspark/DiamondScout-AI) · [Demo →](https://diamondscout-ai.onrender.com)
 
@@ -118,64 +168,89 @@ KBO FA 선수의 최근 성적으로 예상 연봉을 예측하고 구단별 적
 
 > DiamondScout AI 데모는 무료 플랜이라 첫 접속 시 콜드 스타트로 30초쯤 걸립니다.
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7B2FFF,100:00D9FF&height=3&section=header" width="100%" alt="">
 
-## Engineering
+## `04` Engineering
+
+직접 작성한 커밋에서 고른 문제들입니다.
 
 <details>
-<summary><b>RAG·대시보드 비동기 처리 — Redis Queue 전환</b></summary>
+<summary><b>부가 기능 실패가 핵심 API를 500으로 만들던 트랜잭션 전파 문제</b></summary>
 
 <br>
 
-RAG 챗봇 응답과 대시보드 지연위험도·업무편중 재분석이 요청 스레드에서 동기 처리되어, 처리 시간이 길어질수록 API가 그대로 블로킹됐습니다.
+활동 기록 저장이 실패하면 평가 확정·점수 저장 API 전체가 500으로 떨어졌습니다.
 
-`RagQueueWorker` / `DashboardAiQueueWorker`가 Redis Stream을 컨슈머 그룹으로 소비하도록 분리하고, 큐 포화·타임아웃 전용 에러를 추가했습니다. 동시 재분석 요청은 in-flight 마커로 병합하고, 완료 시 SSE로 알립니다.
+호출자 메서드가 이미 `@Transactional`이라, 기록용 메서드의 `REQUIRED` 전파가 같은 물리 트랜잭션에 합류합니다. Spring Data JPA의 `save()`도 자체 트랜잭션 경계를 가져, 여기서 던진 예외가 경계를 빠져나가는 순간 참여 중인 트랜잭션 전체가 rollback-only로 마킹됩니다. 기록 메서드 안에서 예외를 잡아도 이미 늦어, 호출자의 최종 커밋이 `UnexpectedRollbackException`으로 실패합니다.
+
+`REQUIRES_NEW`로 바꾸는 것만으로도 부족했습니다. 같은 이유로 새 트랜잭션 자신이 rollback-only가 되고, 커밋은 메서드 바디가 반환된 뒤 AOP 프록시에서 일어나 `try/catch`가 닿지 않기 때문입니다.
+
+`fix: 활동 기록 실패가 평가 확정/점수 저장 API를 500으로 만들던 문제 수정` · [`7aab8dd7`](https://github.com/rhantj/work-flow/commit/7aab8dd7)
 
 </details>
 
 <details>
-<summary><b>CI 배포 게이트 — 테스트가 깨져도 배포가 나가던 구조</b></summary>
+<summary><b>내부 AI 엔드포인트 인증 누락 — 게이트웨이 우회 직접 호출 차단</b></summary>
 
 <br>
 
-FastAPI 테스트 워크플로가 배포 잡의 `needs`에 없어 테스트가 깨져도 배포가 나갈 수 있었고, 실제로 한 번 발생했습니다. 마이그레이션 버전 중복도 PR 단위로는 보이지 않아 dev/main이 배포 불가 상태가 된 적이 있습니다.
+`X-Internal-Api-Key` 검증이 RAG/Assistant 엔드포인트에만 걸려 있었습니다. docker-compose로 노출된 FastAPI 8000 포트를 통해 Spring 게이트웨이를 우회한 직접 호출이 가능한 상태였습니다.
 
-FastAPI 테스트를 `workflow_call`로 배포 게이트에 편입하고, 마이그레이션 버전 중복 검사를 스크립트 하나로 통일해 deploy 잡의 test 단계에 물렸습니다.
+나머지 엔드포인트(delay·workload·checklist·contribution·meeting) 전체에 동일한 검증을 적용하고, `verify_internal_api_key`를 `core/security.py`로 옮겨 공용화했습니다. Spring 쪽 FastAPI 클라이언트 6개에도 헤더를 추가하고 회귀 테스트를 함께 갱신했습니다.
+
+`fix: 내부 AI 엔드포인트 전체에 서비스 간 공유 시크릿 인증 적용` · [`003a4a0c`](https://github.com/rhantj/work-flow/commit/003a4a0c)
 
 </details>
 
 <details>
-<summary><b>RAG 임베딩 LoRA 파인튜닝 — 서버리스 제약을 로컬 추론으로 우회</b></summary>
+<summary><b>테스트에서만 안 잡히던 401 — Spring Security와 /error forward</b></summary>
 
 <br>
 
-HF Inference API는 서버리스라 파인튜닝한 커스텀 임베딩 모델을 서빙하지 못했습니다. RAG 검색이 쿼리 노이즈에 취약한 상태로 원격 API에 묶여 있었습니다.
+컨트롤러에서 처리되지 않은 예외에 500이 아닌 401이 반환됐습니다.
 
-`BAAI/bge-m3`에 쿼리 노이즈 강건성 실험을 담은 LoRA 파인튜닝을 적용해 병합한 모델을 HF Hub에 올리고, 컨테이너 내부 로컬 추론(sentence-transformers)으로 전환했습니다.
+Spring Boot의 `ErrorPageFilter`가 `/error`로 내부 forward를 하는데, `/error`가 `SecurityConfig`의 permitAll 목록에 없어 이 재요청이 인증 필요로 걸리고 있었습니다. MockMvc는 이 forward를 시뮬레이션하지 않아 그동안 테스트에서 드러나지 않았습니다. mock 없이 실제 서비스로 호출하면 정상(200/400), mock이 예외를 던지게 하면 401이 재현되는 것으로 원인을 확인하고 `/error`를 permitAll에 추가했습니다.
+
+`fix: PR #452 백엔드 테스트 4건 실패 근본 원인 수정` · [`84a9b03b`](https://github.com/rhantj/work-flow/commit/84a9b03b)
 
 </details>
 
 <details>
-<summary><b>Isolation Forest 3축 독립 판정 구조</b></summary>
+<summary><b>프로젝트 전환 시 이전 요청이 화면을 덮어쓰던 경쟁 조건</b></summary>
 
 <br>
 
-이상치 탐지 로직이 축마다 제각각 구현되어 있어 판정 기준을 한 곳에서 검증하기 어려웠습니다. 판정 경로를 `compute_axis_results` 기반 3축 독립 판정 구조로 통일했습니다.
+프로젝트를 전환·생성한 직후, 이전 프로젝트로 나간 조회 요청이 뒤늦게 응답하면 그 응답이 이미 바뀐 현재 화면을 무조건 덮어써 다른 프로젝트의 회의록이 보였습니다.
+
+응답 시점에 요청 당시의 `projectId`와 어긋나면 그 응답을 버리도록 `currentProjectIdRef` 가드를 적용했습니다. 알림 목록에서 쓰던 것과 같은 패턴으로 통일했습니다.
+
+`fix: 회의록 목록 조회에서 프로젝트 전환 시 stale 응답을 무시한다` · [`3caf32f7`](https://github.com/rhantj/work-flow/commit/3caf32f7)
 
 </details>
 
+<details>
+<summary><b>Flyway 버전 중복이 통합테스트 전체를 무너뜨린 건</b></summary>
+
 <br>
+
+마이그레이션 두 개가 같은 버전(`20260728.2`)을 써서 `CompositeMigrationResolver`가 `FlywayException`을 던졌고, 이게 Testcontainers 기반 통합테스트 전체의 컨텍스트 로딩 실패로 번졌습니다. 증상은 테스트 실패였지만 원인은 SQL 파일 이름이었습니다.
+
+backfill이 먼저, orphan 정리가 나중에 실행돼야 하는 순서를 확인하고 뒤쪽을 `_3`으로 재번호했습니다. SQL 내용은 건드리지 않았습니다.
+
+`fix: Flyway 마이그레이션 버전 번호 중복 해소` · [`b86da345`](https://github.com/rhantj/work-flow/commit/b86da345)
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7B2FFF,100:0f0c29&height=3&section=header" width="100%" alt="">
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jjssspark&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" width="100%">
-
-<br><br>
+<br>
 
 궁금한 점이나 함께 만들어 볼 것이 있다면 편하게 연락 주세요
 
-<a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0f3460?style=flat-square&logo=github&logoColor=white" alt="Portfolio"></a>
-<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-EC6C00?style=flat-square&logo=tistory&logoColor=white" alt="Blog"></a>
-<a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-1A73E8?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Portfolio"></a>
+<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-0D1117?style=for-the-badge&logo=tistory&logoColor=EC6C00" alt="Blog"></a>
+<a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 
 </div>
