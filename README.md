@@ -167,6 +167,14 @@ KBO FA 선수의 최근 성적으로 예상 연봉을 예측하고 구단별 적
 </tr>
 </table>
 
+**그 외** —
+[TripMate](https://github.com/jjssspark/TripMate) · AI 여행 일정 생성 ·
+[TruthLens](https://github.com/jjssspark/TruthLens) · AI 생성 콘텐츠 판별 ·
+[PitchIQ](https://github.com/jjssspark/DL_Pitcher) · MLB 구종 예측 + 중계 영상 싱크 ·
+[JIVIS](https://github.com/jjssspark/JIVIS) · Claude 기반 개인 비서 ·
+[위증](https://github.com/rhantj/perjury) · LLM 에이전트 추리게임 ·
+[UniRoad](https://github.com/UNIROAD-KR/Frontend) · 대학생 커뮤니티 앱
+
 > DiamondScout AI 데모는 무료 플랜이라 첫 접속 시 콜드 스타트로 30초쯤 걸립니다.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7B2FFF,100:00D9FF&height=3&section=header" width="100%" alt="">
