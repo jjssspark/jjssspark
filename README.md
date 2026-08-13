@@ -5,7 +5,7 @@
 **쓰는 사람 입장에서 편한 서비스를 만들고, 필요한 곳에 AI를 붙입니다**
 
 <a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Portfolio"></a>
-<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-0D1117?style=for-the-badge&logo=tistory&logoColor=EC6C00" alt="Blog"></a>
+<a href="https://app.notion.com/p/Hi-I-m-JisuPark-942f6f1e619a82528ec28151249cc8b2"><img src="https://img.shields.io/badge/Notion-0D1117?style=for-the-badge&logo=notion&logoColor=FFFFFF" alt="Notion"></a>
 <a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 
 </div>
@@ -250,7 +250,7 @@ backfill이 먼저, orphan 정리가 나중에 실행돼야 하는 순서를 확
 궁금한 점이나 함께 만들어 볼 것이 있다면 편하게 연락 주세요
 
 <a href="https://jjssspark.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Portfolio"></a>
-<a href="https://qkrwltn.tistory.com"><img src="https://img.shields.io/badge/Blog-0D1117?style=for-the-badge&logo=tistory&logoColor=EC6C00" alt="Blog"></a>
+<a href="https://app.notion.com/p/Hi-I-m-JisuPark-942f6f1e619a82528ec28151249cc8b2"><img src="https://img.shields.io/badge/Notion-0D1117?style=for-the-badge&logo=notion&logoColor=FFFFFF" alt="Notion"></a>
 <a href="mailto:hsyoun585@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 
 </div>
